@@ -1,0 +1,9 @@
+event_name,description,fires_when,required_properties,optional_properties,platforms,owner,added_in_version
+user_signed_up,A new account is created,Server confirms the account was created,user_id;signup_channel;platform,referrer_code,ios;android;web,Growth PM,4.0.0
+app_opened,A session starts,App comes to the foreground or the web page loads after 30 min idle,user_id;session_id;platform;app_version,,ios;android;web,Core App PM,4.0.0
+product_viewed,User opens a product detail page,Product page has rendered,user_id;session_id;product_id;category,search_term,ios;android;web,Discovery PM,4.0.0
+added_to_cart,User adds an item to the basket,Server confirms the basket update,user_id;session_id;product_id;quantity,,ios;android;web,Discovery PM,4.0.0
+checkout_started,User opens the checkout screen,Checkout screen has rendered,user_id;session_id;cart_value;item_count,,ios;android;web,Checkout PM,4.0.0
+payment_submitted,User taps Pay,Payment request is sent to the payment provider,user_id;session_id;payment_method;cart_value,,ios;android;web,Checkout PM,4.0.0
+payment_failed,The payment provider returns an error,Provider error response is received,user_id;session_id;payment_method;error_code,,ios;android;web,Checkout PM,4.1.0
+order_completed,An order is placed and paid,Server confirms the order was created,user_id;session_id;order_id;order_value;payment_method,,ios;android;web,Checkout PM,4.0.0

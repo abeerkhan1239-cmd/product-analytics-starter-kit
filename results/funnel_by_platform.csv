@@ -1,0 +1,4 @@
+platform,sessions,open_to_view,view_to_cart,cart_to_checkout,checkout_to_pay,payment_success,session_conversion
+ios,41264,80.4,45.0,71.5,85.9,94.0,20.9
+android,40032,80.4,45.2,71.9,86.0,83.7,18.8
+web,11497,80.1,45.2,71.4,86.2,94.4,21.0

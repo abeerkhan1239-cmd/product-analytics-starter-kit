@@ -1,0 +1,7 @@
+check_name,rows_affected,detail
+Events not in the tracking plan,3566,Order Completed
+Duplicate event_id (retries),8483,8483 event_ids sent more than once
+Missing user_id,1458,"product_viewed,app_opened"
+order_completed without order_value,47,web
+payment_submitted without payment_method,0,
+Sessions without app_opened,0,

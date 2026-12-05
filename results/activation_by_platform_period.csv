@@ -1,0 +1,7 @@
+period,platform,users,activation_pct
+1 before (Jun 1 - Sep 14),android,2440,10.9
+1 before (Jun 1 - Sep 14),ios,2494,9.8
+1 before (Jun 1 - Sep 14),web,664,10.8
+2 during (Sep 15 - Oct 31),android,1430,7.0
+2 during (Sep 15 - Oct 31),ios,1560,11.0
+2 during (Sep 15 - Oct 31),web,412,11.7
